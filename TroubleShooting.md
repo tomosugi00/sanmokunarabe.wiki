@@ -9,7 +9,7 @@
 * CalendarSubscriptionOrchestration
 
 ### 解決策
-AdvancedRestClient等を使って
+* AdvancedRESTclient等を使って
 [Purge single instance history](https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-http-api#purge-single-instance-history)
 を実行する。
 
